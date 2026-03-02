@@ -31,6 +31,30 @@ The primary objective of this project was to demonstrate:
 
 The firmware is structured in a modular and scalable way:
 
+src/
+├── drivers/
+│   ├── dma-UART/
+│   │   ├── sender.cpp
+│   │   └── sender.h
+│   ├── dth/
+│   │   ├── humidity.cpp
+│   │   └── humidity.h
+│   ├── gas/
+│   │   ├── gas.cpp
+│   │   └── gas.h
+│   ├── mpu6050/
+│   │   ├── mpu6050.cpp
+│   │   └── mpu6050.h
+│   └── RFID-RC522/
+│       ├── RFID.cpp
+│       └── RFID.h
+│
+├── protocols/
+├── system/
+├── task/
+├── web/
+└── main.cpp
+
 
 ### Architecture Philosophy
 
